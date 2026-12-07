@@ -9,7 +9,9 @@ SDI reads the PDF set, pairs each plan with the schedule that governs it, and fl
 
 <a href="https://youtu.be/SWdQu5wVlik"><img src="media/film-thumbnail.png" width="820" alt="Watch the SDI film on YouTube (4 min 54 s). The plan labels B10 as 230x600; the schedule lists B10 as 230x400. They can't both be right."></a>
 
-▶ **[Watch the film](https://youtu.be/SWdQu5wVlik)** (4:54) · Nittany AI Challenge prototype, December 2026
+### ▶ [Watch the film](https://youtu.be/SWdQu5wVlik) (4:54) &nbsp;·&nbsp; 📄 [Read the prototype summary](SDI-prototype-summary.pdf) (PDF, 2 pages)
+
+Nittany AI Challenge prototype, December 2026
 
 </div>
 
