@@ -12,13 +12,14 @@ No licence is granted to use, copy, modify or distribute SDI or the contents of 
 
 | Material | Where | Rights |
 | --- | --- | --- |
-| Geist typeface | Film thumbnail, workflow graphic, summary PDF | © 2023 Vercel, made in collaboration with basement.studio. SIL Open Font License 1.1 |
-| Geist Mono typeface | Film thumbnail, workflow graphic, summary PDF | © 2024 The Geist Project Authors. SIL Open Font License 1.1 |
+| Geist typeface | Film thumbnail, workflow graphic | © 2023 Vercel, made in collaboration with basement.studio. SIL Open Font License 1.1 |
+| Geist Mono typeface | Film thumbnail, workflow graphic | © 2024 The Geist Project Authors. SIL Open Font License 1.1 |
 | Instrument Serif typeface | Film thumbnail | © 2022 The Instrument Serif Project Authors. SIL Open Font License 1.1 |
+| Lato typeface | Summary PDF | © Łukasz Dziedzic. SIL Open Font License 1.1 |
 | Microsoft Windows system typefaces (Segoe UI, Bahnschrift) | App screenshots | © Microsoft Corporation |
 | Excerpt of the Medical College drawing set | Film thumbnail | Shown to illustrate the prototype. Rights remain with their owners |
 
-The images contain only rendered text in these typefaces. The summary PDF embeds subsets of the Geist typefaces. No separate font files are included. The Cedar Annex drawings in the app screenshots are fictitious and were made for this page.
+The images contain only rendered text in these typefaces. The summary PDF embeds subsets of the Lato typeface. No separate font files are included. The Cedar Annex drawings in the app screenshots are fictitious and were made for this page.
 
 ## Trademarks and affiliation
 
